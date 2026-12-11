@@ -122,6 +122,6 @@ Licenses of the individual modules of OSI² ONE that are used without alteration
 
 ## (Funding)
 
-This project has recieved an Open Science Hacker grant from the Lili's Proto Lab
+This project has received an Open Science Hacker grant from the Lili's Proto Lab
 
 ![LPL sharing image](./Docs/Images/lpl_sharing.jpg)
